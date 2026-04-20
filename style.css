@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:#111827;
+}
+
+.logo{color:#f59e0b;}
+
+nav ul{display:flex;list-style:none;}
+nav ul li{margin-left:25px;}
+nav a{color:white;text-decoration:none;}
+nav a:hover{color:#f59e0b;}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+}
+
+.hero-left h1{font-size:55px;}
+.hero-left h2{color:#f59e0b;}
+.hero-left p{margin:10px 0;}
+
+.btn{
+    background:#f59e0b;
+    padding:10px 20px;
+    border-radius:20px;
+    color:black;
+    text-decoration:none;
+}
+
+.btn-outline{
+    border:1px solid #f59e0b;
+    padding:10px 20px;
+    border-radius:20px;
+    color:#f59e0b;
+}
+
+.hero-right img{width:280px;}
+
+/* STATS */
+.stats{
+    display:flex;
+    justify-content:space-around;
+    padding:40px;
+    background:#1e293b;
+}
+
+/* CARDS */
+.card{
+    margin:30px;
+    padding:20px;
+    background:#1e293b;
+    border-radius:10px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+    gap:10px;
+}
+
+.box{
+    background:#334155;
+    padding:10px;
+    text-align:center;
+    border-radius:10px;
+}
+
+/* SERVICES */
+.services{
+    padding:40px;
+    text-align:center;
+}
+
+.services h2{color:#f59e0b;margin-bottom:20px;}
+
+/* PROJECT */
+.project{
+    background:#334155;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+/* QUOTE */
+.quote{
+    text-align:center;
+    padding:30px;
+    opacity:0.7;
+}
